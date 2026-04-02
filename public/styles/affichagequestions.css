@@ -1,0 +1,140 @@
+
+
+.search-box {
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    padding: 6px 15px;
+    display: flex;
+    align-items: center;
+    width: 250px;
+    background-color: white;
+  }
+
+  .search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-style: italic;
+    font-size: 13px;
+    background: transparent;
+  }
+
+  .search-icon {
+    font-size: 1rem;
+    color: #b6b4b4;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+
+  .mode-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    margin-left: 15px;
+    cursor: pointer;
+  }
+
+
+ 
+  .navbar-nav .nav-item {
+      margin-right: 15px; /* Espacement entre les liens */
+  }
+  
+  .search-box {
+      margin-left: auto; /* Pousser la zone de recherche vers la droite */
+      margin-right: 15px; /* Espacement avant le bouton Login */
+  }
+  
+  .navbar-brand {
+      margin-right: 20px; /* Espacement après le logo */
+  }
+
+
+
+    /*la forme du boutton*/
+    .shape{
+        border-radius: 50px;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+    .rightNavBar {
+        margin-right: 20px; /* Réduisez la marge */
+    }
+
+    .leftNavBar {
+        margin-left: 20px; /* Réduisez la marge */
+    }
+    .navbar-sticky {
+        position: sticky;
+        top: 0; /* Positionne la navbar au sommet de la page */
+        z-index: 1030; /* Assure que la navbar reste au-dessus du contenu */
+    }
+/* Reset des styles par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    line-height: 1.6;
+    font-size: 16px;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px; /* Largeur maximale du conteneur */
+    margin: 0 auto; /* Centrage horizontal */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre pour un effet moderne */
+}
+
+h1 {
+    text-align: center; /* Titre centré */
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+strong {
+    color: #34495e; /* Couleur plus foncée pour les étiquettes */
+}
+
+
+
+/* Style pour les champs de détails */
+.details {
+    margin-bottom: 15px;
+}
+
+.details strong {
+    display: inline-block;
+    width: 150px; /* Largeur fixe pour aligner les étiquettes */
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    a.btn {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,0 +1,218 @@
+  * {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: #f9f9f9;
+      overflow-x: hidden;
+    }
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 250px;
+      background-color: #ffffff;
+      box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      transition: all 0.3s ease;
+      z-index: 999;
+    }
+    .sidebar.collapsed {
+      width: 70px;
+    }
+    .sidebar .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 25px;
+      transition: all 0.3s ease;
+    }
+    .sidebar .logo img {
+      width: 40px;
+      height: 40px;
+    }
+    .sidebar .logo span {
+      font-size: 18px;
+      font-weight: 600;
+      color: #333;
+      transition: all 0.3s ease;
+    }
+    .sidebar.collapsed .logo span {
+      display: none;
+    }
+    .sidebar.collapsed .logo {
+      justify-content: center;
+    }
+    .sidebar ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    .sidebar li {
+      margin-bottom: 10px;
+    }
+    .sidebar a {
+      text-decoration: none;
+      color: #333;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .sidebar a:hover {
+      background-color: rgb(48, 108, 198);
+      color: #fff;
+    }
+    .sidebar.collapsed a span {
+      display: none;
+    }
+    .sidebar a.active {
+      background-color: rgb(48, 108, 198); /* Même couleur que hover */
+      color: #fff; /* Même couleur que hover */
+  }
+    .content {
+      margin-left: 250px;
+      padding: 20px;
+      transition: margin-left 0.3s ease;
+    }
+    .content.collapsed {
+      margin-left: 70px;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .navbar .user-profile {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .navbar .user-profile img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .actions select,
+    .actions button {
+      padding: 5px 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .btn-primary {
+      background-color: #0d6efd;
+      color: #fff;
+      border: none;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: #f4f4f4;
+      font-weight: 600;
+    }
+    @media (max-width: 768px) {
+      .sidebar {
+        left: -250px;
+      }
+      .sidebar.active {
+        left: 0;
+      }
+      .content {
+        margin-left: 0;
+      }
+      #sidebarOverlay {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.3);
+        z-index: 998;
+        display: none;
+      }
+      #sidebar.active ~ #sidebarOverlay {
+        display: block;
+      }
+    }
+
+
+
+
+          /* Styles généraux */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f9;
+      }
+
+      .dashboard-container {
+        padding: 20px;
+      }
+
+      .welcome-section {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .welcome-section h1 {
+        font-size: 2rem;
+        color: #333;
+      }
+
+      .welcome-section p {
+        font-size: 1rem;
+        color: #666;
+      }
+
+      .stats-section {
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 30px;
+      }
+
+      .stat-card {
+        background-color: #dbe7ec;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        text-align: center;
+        width: 22%;
+      }
+
+      .stat-card h2 {
+        font-size: 1.2rem;
+        color: #333;
+      }
+
+      .stat-card p {
+        font-size: 1.5rem;
+        color: #0063cc;
+      }
+
+
+
+
+

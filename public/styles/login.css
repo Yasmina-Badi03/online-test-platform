@@ -1,0 +1,94 @@
+
+body {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     background-color: #f0f4f8;
+ }
+
+ .login-card {
+     background-color:white;
+     border-radius: 15px;
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+     padding: 20px;
+     width: 500px;
+ }
+
+ .avatar {
+     text-align: center;
+     margin-bottom: 20px;
+ }
+
+ .avatar img {
+     width: 150px;
+     height: 150px;
+     border-radius: 50%;
+ }
+
+
+ .input-group-text {
+     background-color:rgb(167, 179, 198);
+     color: white;
+ }
+
+ .btn {
+ background-color:rgb(133, 181, 253); /* Couleur de fond */
+ color: white; /* Couleur du texte */
+ border: none; /* Supprimer la bordure */
+ padding: 10px 20px; /* Espacement interne */
+ font-size: 16px; /* Taille du texte */
+ border-radius: 8px; /* Coins arrondis */
+ cursor: pointer; /* Curseur au survol */
+ transition: all 0.3s ease; /* Animation fluide */  
+}
+
+.btn:hover {
+ background-color:rgb(133, 181, 253); /* Couleur de fond */
+ color: white; /* Couleur du texte */
+ transform: scale(1.05); /* Effet d'agrandissement */
+ box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Ombre légère */
+}
+     
+
+ .icons-container {
+     position: fixed;
+     top: 50%;
+     right: 20px;
+     transform: translateY(-50%);
+ }
+ .icon-item {
+     background: #fff;
+     border: 1px solid #ddd;
+     border-radius: 5px;
+     padding: 10px;
+     margin-bottom: 10px;
+     text-align: center;
+     cursor: pointer;
+ }
+ .icon-item i {
+     font-size: 24px;
+     color: #333;
+ }
+ /* Style général pour les messages */
+ .message {
+     padding: 10px;
+     margin-bottom: 20px;
+     border-radius: 5px;
+     font-size: 1rem;
+     text-align: center;
+ }
+
+ /* Style pour les messages d'erreur */
+ .error-message {
+     background-color: #f8d7da; /* Fond rouge clair */
+     color: #721c24; /* Texte rouge foncé */
+     border: 1px solid #f5c6cb; /* Bordure rouge clair */
+ }
+
+ /* Style pour les messages de succès (optionnel) */
+ .success-message {
+     background-color: #d4edda; /* Fond vert clair */
+     color: #155724; /* Texte vert foncé */
+     border: 1px solid #c3e6cb; /* Bordure verte clair */
+ }
